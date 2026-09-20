@@ -1,40 +1,48 @@
 # Hey there, I'm Dhruv 👋
 
-Full Stack Engineer building scalable systems at **Enso** | IIIT Jabalpur '24
+Full-stack engineer at **Enso** · IIITDM Jabalpur '24
+
+Days: LLM agents, RAG, query engines. Nights: custom websites and products.
 
 ## 🚀 What I Do
 
-I build high-performance distributed systems and AI-powered applications. Currently improving contract parsing accuracy with vector embeddings and semantic search at Enso.
+I build systems that have to stay fast under load, then take one custom build at a time after hours.
 
-**Recent highlights:**
-- Engineered [SneakDex](https://www.dhruvrishishwar.com/projects/sneakdex/live) — a production-grade distributed search engine indexing 80K+ documents with sub-second latencies
-- Built microservices architecture with Go, Rust, and Python orchestrated via Kafka
-- Implemented hybrid search combining vector DB and full-text search with 80%+ cache hit rates
+### Days: Enso
+- Cut query p95 from 26s to under 1s and dashboard load from 34.7s to under 5s
+- Shipped the platform's busiest endpoint, handling 53K requests/week
+- Built a tool-calling LLM agent across 31 business object types
+- Built a contract-intelligence pipeline: OCR + RAG over Qdrant
+
+### Nights: Freelance
+- **Live client:** [Dr. R.S. Bhati](https://www.drrsbhati.com/): clinic site with OTP login, slot booking, staff dashboard, Hindi + English, and PWA support
+- **Also shipped:** [SneakDex](https://www.dhruvrishishwar.com/projects/sneakdex): distributed hybrid search (Go / Rust / Python, Kafka, vector DB + full-text, sub-second queries)
+
+👉 **Hire me:** [dhruvrishishwar.com/hire](https://www.dhruvrishishwar.com/hire)
 
 ## 💻 Tech Stack
 
-```
-Languages:     TypeScript/JavaScript • Python • Go • Rust • C++ • Java
-Frontend:      React.js • Next.js • Node.js
-Backend:       Microservices • Apache Kafka • Docker • Redis
-Databases:     PostgreSQL • Qdrant (Vector DB) • Redis
-ML & Search:   Vector Embeddings • Semantic Search • Sentence Transformers
-DevOps:        AWS • CI/CD • Prometheus • Grafana
-```
+- **Languages:** TypeScript/JavaScript · Python · Go · Rust · C++ · Java
+- **Frontend:** React.js · Next.js
+- **Backend:** Node.js · Microservices · Apache Kafka · Docker
+- **Databases:** PostgreSQL · ClickHouse · Qdrant (Vector DB) · Redis
+- **ML & Search:** LLM Agents · RAG · Vector Embeddings · Semantic Search
+- **DevOps:** AWS · CI/CD · Prometheus · Grafana
 
 ## 🔧 Current Focus
 
-- Distributed systems architecture
-- Vector embeddings and semantic search
-- ML-powered search engines
-- Performance optimization at scale
+- Query engines and performance under load
+- LLM agents and RAG pipelines
+- Custom websites, web apps, and internal tools
+- One freelance slot at a time, evenings and weekends
 
 ## 📫 Let's Connect
 
+[![Hire](https://img.shields.io/badge/Hire-dhruvrishishwar.com%2Fhire-c6ff66?style=flat&logo=safari&logoColor=black)](https://www.dhruvrishishwar.com/hire)
 [![Portfolio](https://img.shields.io/badge/Portfolio-dhruvrishishwar.com-000000?style=flat&logo=safari&logoColor=white)](https://www.dhruvrishishwar.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dhruvrishishwar-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/dhruvrishishwar)
-[![Email](https://img.shields.io/badge/Email-dhruvrishishwar2@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:dhruvrishishwar2@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dhruvrishishwar-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/dhruvrishishwar/)
+[![Email](https://img.shields.io/badge/Email-dhruvrishishwar2%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:dhruvrishishwar2@gmail.com)
 
 ---
 
-💡 Open to collaborating on distributed systems, search infrastructure, and ML engineering projects
+Taking 1 custom project at a time. Brief → [dhruvrishishwar.com/hire](https://www.dhruvrishishwar.com/hire)
