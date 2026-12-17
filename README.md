@@ -32,7 +32,3 @@ I build systems that have to stay fast under load.
 [![Portfolio](https://img.shields.io/badge/Portfolio-dhruvrishishwar.com-000000?style=flat&logo=safari&logoColor=white)](https://www.dhruvrishishwar.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dhruvrishishwar-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/dhruvrishishwar/)
 [![Email](https://img.shields.io/badge/Email-dhruvrishishwar2%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:dhruvrishishwar2@gmail.com)
-
----
-
-Taking 1 custom project at a time. Brief → [dhruvrishishwar.com/hire](https://www.dhruvrishishwar.com/hire)
